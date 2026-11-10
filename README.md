@@ -122,5 +122,5 @@ setting. Double-click the handle to restore the default width.
 The sample is from the JHU BodyMaps developer-call dataset:
 <http://www.cs.jhu.edu/~zongwei/dataset/BDMAP_00000338.zip>.
 
-Application code is MIT licensed. The CT and segmentation data remain the
+Application code is [MIT licensed](LICENSE). The CT and segmentation data remain the
 property of their original authors and are not covered by the code license.
