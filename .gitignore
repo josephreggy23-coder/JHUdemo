@@ -15,3 +15,7 @@ npm-debug.log*
 
 # Logs
 *.log
+
+# Tool caches
+.eslintcache
+.vite/
