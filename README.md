@@ -63,6 +63,7 @@ npm run dev
 
 The development server prints the local address. To serve the production
 build locally instead, run `npm run build` followed by `npm run preview`.
+Use `npm run test:watch` to rerun tests automatically while editing.
 
 ## Checks
 
