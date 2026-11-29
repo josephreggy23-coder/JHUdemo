@@ -75,6 +75,8 @@ npm run build
 npm audit
 ```
 
+If `format:check` fails, run `npm run format` to apply Prettier fixes.
+
 Continuous integration runs the same checks for every pull request.
 
 To report a vulnerability, see [SECURITY.md](SECURITY.md).
