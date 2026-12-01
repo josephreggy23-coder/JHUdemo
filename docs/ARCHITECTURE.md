@@ -29,6 +29,10 @@ Correction drawing ────────────────────�
 - `src/main.ts` is the NiiVue adapter and accessible DOM controller.
 - `public/sw.js` caches the application shell so the viewer works offline after
   the first successful load.
+- `server/sites-worker.js` serves built assets and falls back to `index.html`
+  for unmatched HTML requests.
+- `scripts/prepare-sites.mjs` copies that worker to `dist/server/index.js` after
+  the Vite build.
 
 ## Medical-image rules
 
