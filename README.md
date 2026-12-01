@@ -1,3 +1,6 @@
+<!-- umbrella-banner -->
+<p align="center"><img src=".github/banner.png" alt="BodyMaps Review: read track" width="100%"></p>
+
 # BodyMaps Segmentation Review
 
 Browser-based CT and segmentation review for Project 1 of the JHU BodyMaps
