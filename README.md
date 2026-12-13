@@ -2,8 +2,6 @@
 <p align="center"><img src=".github/banner-bw.png" alt="Browser-Based CT Segmentation Review for the BodyMaps Atlas" width="100%"><br><sub>Banner: EEG recording photo by Laurens R. Krol, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, cropped and desaturated.</sub></p>
 <!-- /umbrella-banner -->
 
-<!-- /umbrella-banner -->
-
 # BodyMaps Segmentation Review
 
 Browser-based CT and segmentation review for Project 1 of the JHU BodyMaps
