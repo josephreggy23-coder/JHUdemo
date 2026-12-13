@@ -131,5 +131,6 @@ Single-key shortcuts are ignored while a text field or dropdown has focus.
 The sample is from the JHU BodyMaps developer-call dataset:
 <https://www.cs.jhu.edu/~zongwei/dataset/BDMAP_00000338.zip>.
 
-Application code is [MIT licensed](LICENSE). The CT and segmentation data remain the
-property of their original authors and are not covered by the code license.
+Application code is [MIT licensed](LICENSE). The CT and segmentation data
+remain the property of their original authors and are not covered by the code
+license.
