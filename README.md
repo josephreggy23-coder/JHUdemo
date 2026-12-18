@@ -72,11 +72,11 @@ Use `npm run test:watch` to rerun tests automatically while editing.
 ## Checks
 
 ```bash
+npm audit --audit-level=high
 npm run format:check
 npm test
 npm run typecheck
 npm run build
-npm audit
 ```
 
 If `format:check` fails, run `npm run format` to apply Prettier fixes.
