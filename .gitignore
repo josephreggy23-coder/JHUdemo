@@ -22,3 +22,6 @@ npm-debug.log*
 
 # npm pack output
 *.tgz
+
+# Vite config bundling temp files
+vite.config.*.timestamp-*
