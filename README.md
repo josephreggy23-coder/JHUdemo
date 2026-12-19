@@ -130,6 +130,7 @@ Single-key shortcuts are ignored while a text field or dropdown has focus.
 
 The sample is from the JHU BodyMaps developer-call dataset:
 <https://www.cs.jhu.edu/~zongwei/dataset/BDMAP_00000338.zip>.
+The bundled CT and masks are in `public/data/`.
 
 Application code is [MIT licensed](LICENSE). The CT and segmentation data
 remain the property of their original authors and are not covered by the code
